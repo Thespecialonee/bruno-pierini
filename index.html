@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio | Bruno Pierini</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="logo">Bruno Pierini</div>
+    <button class="menu-toggle" id="menu-toggle">☰</button>
+    <nav id="navbar">
+        <ul class="nav-links">
+            <li><a href="#sobre">Sobre mim</a></li>
+            <li><a href="#formacao">Formação</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contato">Contato</a></li>
+            <li><button id="theme-toggle">🌙 Tema Escuro</button></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section id="sobre" class="section">
+        <div class="container">
+            <h2>Sobre mim</h2>
+            <p>Olá! Sou Bruno Miguel Pierini, Analista de Programação Pleno com forte atuação em engenharia de dados e desenvolvimento backend.</p>
+            <p>Tenho experiência sólida na construção de aplicações corporativas utilizando Java (11/21) e Spring Boot, além de automatizar pipelines de dados com Python e Apache Airflow. Gosto de resolver problemas complexos de integração e otimizar consultas em bancos de dados relacionais e distribuídos. Nas horas vagas, curto jogar Tibia, Magic: The Gathering e explorar distribuições Linux voltadas para performance.</p>
+        </div>
+    </section>
+
+    <section id="formacao" class="section bg-alt">
+        <div class="container">
+            <h2>Formação</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>CST em Ciência de Dados (EAD)</h3>
+                    <p><strong>Status:</strong> Em andamento</p>
+                    <p>Foco em análise estatística, machine learning e manipulação de grandes volumes de dados.</p>
+                </div>
+                <div class="card">
+                    <h3>Idiomas</h3>
+                    <p><strong>Inglês:</strong> Leitura técnica avançada e comunicação intermediária.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="section">
+        <div class="container">
+            <h2>Portfólio</h2>
+            <p>Confira alguns dos projetos e tecnologias com as quais trabalho no meu <a href="https://github.com/Thespecialonee?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+            <ul class="projetos-lista">
+                <li><strong>Integração de Protocolos MVNO:</strong> Desenvolvimento de produtores Kafka e gerenciamento de status em microsserviços.</li>
+                <li><strong>Pipelines de Dados:</strong> Criação e documentação de DAGs no Airflow utilizando Python e Docker.</li>
+                <li><strong>Otimização de Banco de Dados:</strong> Scripts complexos em MySQL, MariaDB e Trino para sincronização de gatilhos e integrações de ERP.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contato" class="section bg-alt">
+        <div class="container">
+            <h2>Contato</h2>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome completo">
+                    <span class="error-msg" id="error-nome"></span>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" placeholder="usuario@dominio.com">
+                    <span class="error-msg" id="error-email"></span>
+                </div>
+                <div class="form-group">
+                    <label for="mensagem">Mensagem:</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Sua mensagem aqui..."></textarea>
+                    <span class="error-msg" id="error-mensagem"></span>
+                </div>
+                <button type="submit" class="btn">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Bruno Pierini. Desenvolvido para fins acadêmicos.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
